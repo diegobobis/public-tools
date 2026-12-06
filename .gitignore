@@ -1,0 +1,12 @@
+**/build/
+**/dist/
+.DS_Store
+*.dSYM/
+*.log
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.key
+release/
