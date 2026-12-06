@@ -1,0 +1,2 @@
+Renderer: Apple Software Renderer
+PASS: 75 frames; copy count/fade, spacing, opacity, foreground priority, partial alpha, clipping, bypass, live updates and GL state.

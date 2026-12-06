@@ -1,0 +1,2 @@
+Renderer: Apple Software Renderer
+PASS: 71 frames; offset ROI isolation, source confinement, two-block changes, 5/30/300 seconds, Still and resume, pause/seek, release, empty ROI, alpha, viewport and GL state.

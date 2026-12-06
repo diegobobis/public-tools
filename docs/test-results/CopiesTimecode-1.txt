@@ -1,0 +1,4 @@
+PASS: límites, saltos de posición y OSC float big-endian
+PASS: 44100 Hz, 1059 frames decoded, cue boundaries and backward seek
+PASS: 48000 Hz, 1059 frames decoded, cue boundaries and backward seek
+PASS: 96000 Hz, 1059 frames decoded, cue boundaries and backward seek

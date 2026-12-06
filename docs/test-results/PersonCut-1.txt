@@ -1,0 +1,4 @@
+Renderer: Apple Software Renderer
+PASS: actual, 10 frames; GL loading, pass-through, state restoration; synthetic mode also checks mask orientation, premultiplied alpha, inverse and reset.
+Renderer: Apple Software Renderer
+PASS: synthetic, 17 frames; GL loading, pass-through, state restoration; synthetic mode also checks mask orientation, premultiplied alpha, inverse and reset.

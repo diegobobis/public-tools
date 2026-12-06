@@ -1,0 +1,5 @@
+sysctlbyname for kern.hv_vmm_present failed with status -1kIOSurfaceMethodSetCoreVideoBridgedKeys failed: 10000003
+Renderer: Apple Software Renderer
+PASS: actual-infer, 16 frames; GL loading, pass-through, state restoration; synthetic mode also checks mask orientation, premultiplied alpha, inverse and reset.
+Renderer: Apple Software Renderer
+PASS: synthetic, 19 frames; GL loading, pass-through, state restoration; synthetic mode also checks mask orientation, premultiplied alpha, inverse and reset.
